@@ -1,5 +1,23 @@
 # VidSlide Agent CLI
 
+> **⚠️ ARCHIVED / 已归档合并**
+>
+> 本仓库已归档，不再单独维护。所有 Agent CLI 能力、统一纯 Python 提取内核 `vidslide_core`、多模态审图原语（`contact-sheet`、`clusters`、`duplicates`、`crop-hints`、`decide`、`--fix-levels`、`--auto-crop`、`--write-mapping`）以及 `skills/vidslide/SKILL.md` 均已修复并整合进主仓库 **[PWO-CHINA/VidSlide](https://github.com/PWO-CHINA/VidSlide)**（`v0.7.0+`）。
+>
+> 迁移后快速使用：
+> ```bash
+> git clone https://github.com/PWO-CHINA/VidSlide.git
+> cd VidSlide && pip install -e .
+> vidslide extract "lecture.mp4" -o "lecture.vidslide" --preset high_recall --quiet
+> vidslide inspect "lecture.vidslide" --contact-sheet --clusters --duplicates --crop-hints
+> vidslide decide "lecture.vidslide" --actions-file decisions.json
+> vidslide export "lecture.vidslide" --format pdf --fix-levels auto --auto-crop --write-mapping
+> ```
+>
+> This repository is archived and superseded by **[PWO-CHINA/VidSlide](https://github.com/PWO-CHINA/VidSlide)** (`v0.7.0+`). Please use the unified repository for all future extraction and agent-assisted curation workflows.
+
+---
+
 **AI-native command-line tool for extracting PowerPoint slides from screen recordings.**
 
 Built on the proven VidSlide v0.4.1 extraction engine with complete quality assurance workflow designed for AI agent consumption.
